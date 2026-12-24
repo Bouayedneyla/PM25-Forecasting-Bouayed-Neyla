@@ -1,0 +1,17 @@
+# Données : non envoyées sur GitHub (seuls les .gitkeep le sont)
+data/**
+!data/**/
+!data/**/.gitkeep
+
+cache/
+reference/
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+.spyproject/
+.DS_Store
+Thumbs.db
+*.tmp

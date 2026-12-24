@@ -1,0 +1,2 @@
+model_id,model_group,description,pipeline_hash,library_versions,python_version,hardware,search_strategy,n_trials,search_space_id,fold_file,start_time,end_time,git_commit,notes
+bilstm_pm25,G17,"BiLSTM, past 7/14 days, horizon 1 day",7fc6da423440,"{""tensorflow"": ""2.22.1"", ""keras"": ""3.16.0"", ""optuna"": ""5.1.0"", ""numpy"": ""2.5.4"", ""pandas"": ""3.0.6""}",3.12.3,CPU Intel Xeon 2.10GHz (container); no GPU,optuna_tpe,50,G17_v1,folds_temporal.json;folds_spatial.json;folds_standard.json,2026-12-23T12:12:29,2026-12-23T17:11:09,,seed 42

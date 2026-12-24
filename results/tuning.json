@@ -1,0 +1,32 @@
+{
+ "top3": [
+  {
+   "hidden_size": 32,
+   "num_layers": 1,
+   "dropout": 0.5,
+   "learning_rate": 0.001,
+   "window_size": 14,
+   "inner_rmse": 4.501826286315918
+  },
+  {
+   "hidden_size": 32,
+   "num_layers": 1,
+   "dropout": 0.3,
+   "learning_rate": 0.001,
+   "window_size": 14,
+   "inner_rmse": 4.5392165184021
+  },
+  {
+   "hidden_size": 32,
+   "num_layers": 1,
+   "dropout": 0.2,
+   "learning_rate": 0.001,
+   "window_size": 14,
+   "inner_rmse": 4.557783603668213
+  }
+ ],
+ "n_trials": 50,
+ "n_inner_train": 3015,
+ "n_inner_val": 516,
+ "search_time_sec": 1206.787957
+}
